@@ -1,0 +1,28 @@
+{
+  "name": "claude-agent-builder",
+  "version": "1.0.0",
+  "description": "Complete toolkit for building Claude AI agents with Next.js",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=packages/dashboard",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "clean": "rm -rf node_modules packages/*/node_modules packages/*/.next packages/*/dist"
+  },
+  "keywords": [
+    "claude",
+    "ai",
+    "agent",
+    "nextjs",
+    "monorepo"
+  ],
+  "author": "Willem van den Berg",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/claude-agent-builder.git"
+  }
+}

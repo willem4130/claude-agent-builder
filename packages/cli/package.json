@@ -1,0 +1,41 @@
+{
+  "name": "create-claude-agent",
+  "version": "1.0.0",
+  "description": "Scaffold Claude AI agents instantly with Next.js",
+  "main": "src/index.js",
+  "bin": {
+    "create-claude-agent": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "node bin/cli.js test-project"
+  },
+  "keywords": [
+    "claude",
+    "ai",
+    "agent",
+    "nextjs",
+    "cli",
+    "scaffold",
+    "anthropic",
+    "vercel-ai-sdk"
+  ],
+  "author": "Willem van den Berg",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.1.0",
+    "fs-extra": "^11.2.0",
+    "inquirer": "^8.2.5",
+    "ora": "^5.4.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/create-claude-agent.git"
+  }
+}
